@@ -1,0 +1,9 @@
+# Holds the Gemini API key and the user's own region/settings; created on first run from config.py
+config.json
+config.tmp
+# Per-game translation caches: personal data, grows with play
+cache/
+__pycache__/
+*.pyc
+venv/
+.venv/
